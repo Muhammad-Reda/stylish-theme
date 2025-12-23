@@ -1,0 +1,205 @@
+google-codelab-step .inner {
+  background-color: #2e3440;
+}
+
+google-codelab-step {
+  background-color: #2e3440;
+}
+
+ol {
+  background-color: #2e3440;
+}
+
+google-codelab {
+  background-color: #2e3440 !important;
+  color: #eceff4 !important;
+}
+
+#codelab-title {
+  background-color: #434c5e !important;
+  color: #eceff4;
+}
+
+devsite-language-selector {
+  background-color: #f4f2f2 !important;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+a,
+span,
+option,
+select {
+  color: #eceff4;
+  font-family: "JetBrains Mono", monospace;
+}
+
+p > code {
+  background-color: #4c566a !important;
+  color: #eceff4;
+  border: none;
+}
+
+a > code {
+  background-color: #4c566a !important;
+  color: #eceff4;
+  border: none;
+}
+
+li > a > code {
+  background-color: #4c566a !important;
+  color: #eceff4;
+  border: none;
+}
+
+ul code {
+  background-color: #4c566a !important;
+  color: #eceff4;
+  border: none;
+}
+
+.about-card {
+  background-color: #3b4252 !important;
+}
+
+.codelab-title {
+  color: #eceff4;
+}
+
+.last-updated {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.authors {
+  font-family: "JetBrains Mono", monospace;
+}
+
+google-codelab-step .step-title > a {
+  color: #eceff4 !important;
+}
+
+strong {
+  color: #eceff4 !important;
+  font-weight: bold;
+}
+
+.metadata {
+  background-color: #2e3440 !important;
+}
+
+.metadata > a {
+  color: #eceff4 !important;
+}
+
+ol > li > a {
+  background-color: #79b8ca !important;
+  color: #3b4252 !important;
+  border: none !important;
+}
+
+li .step > span {
+  color: #3b4252 !important;
+}
+
+span.step::before {
+  background-color: #3b4252 !important;
+}
+
+.instructions {
+  box-shadow: none !important;
+}
+
+.title > a {
+  color: #eceff4 !important;
+}
+
+#arrow-back {
+  color: #eceff4 !important;
+}
+
+devsite-user #devsite-signin-btn {
+  color: #eceff4 !important;
+}
+
+devsite-language-selector:nth-child(4) {
+  color: #eceff4 !important;
+}
+
+ul a {
+  color: #88c0d0 !important;
+}
+
+ul a code {
+  color: #88c0d0 !important;
+}
+
+p > a {
+  color: #88c0d0 !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.special {
+  background-color: #8fbcbb !important;
+  border: none !important;
+}
+
+.special > p {
+  color: black !important;
+}
+
+.special strong {
+  color: black !important;
+}
+
+.special a {
+  color: black !important;
+  background: none !important;
+}
+
+ul a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+devsite-user:nth-child(5) .devsite-devprofile-button {
+  color: #eceff4 !important;
+  background-color: #3b4252 !important;
+}
+
+ol > li > code {
+  background-color: #4c566a !important;
+  color: #eceff4;
+  border: none;
+}
+
+a code {
+  background-color: #4c566a !important;
+  color: #88c0d0 !important;
+  border: none !important;
+}
+
+li > a > code {
+  background-color: #4c566a !important;
+  color: #88c0d0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+em > code {
+  background-color: #4c566a !important;
+  color: #eceff4;
+  border: none;
+}
+
+strong > code {
+  background-color: #4c566a !important;
+  color: #eceff4;
+  border: none;
+}
